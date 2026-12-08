@@ -1,34 +1,33 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" width="100%" alt="Behro’z Yuldoshev — AI for cities, open source, Tashkent">
+  <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+  <img src="hero-light.svg" width="100%" alt="Hi, I'm Behro'z. I build reliable systems — the systems public organisations use every day, from the accounting logic to the deploy on the server.">
 </picture>
 
-Information Security student at Vatan University, Tashkent. I build open-source tools that put AI to work on city data.
+<p align="center">
+  <a href="https://github.com/Behruzbek007/uztraffic"><b>OQIM AI</b></a> ·
+  <a href="https://oqim.numbo.uz">Live demo</a> ·
+  <a href="https://github.com/Behruzbek007/uztraffic/labels/good%20first%20issue">Good first issues</a> ·
+  <a href="https://github.com/Behruzbek007/uztraffic/discussions">Discussions</a>
+</p>
 
-### Featured: OQIM AI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="work-dark.svg">
+  <img src="work-light.svg" width="100%" alt="Selected work">
+</picture>
 
-<a href="https://oqim.numbo.uz">
-  <img src="https://raw.githubusercontent.com/Behruzbek007/uztraffic/main/docs/images/dashboard.jpg" width="100%" alt="OQIM AI live map of central Tashkent with congestion-coloured streets and signalised intersections">
-</a>
+<p>
+  <a href="https://github.com/Behruzbek007/uztraffic"><picture><source media="(prefers-color-scheme: dark)" srcset="card-oqim-dark.svg"><img src="card-oqim-light.svg" width="49%" alt="OQIM AI — traffic signals run by deep reinforcement learning, open source"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="card-qarz-dark.svg"><img src="card-qarz-light.svg" width="49%" alt="Yoshkent Qarz — debt accounting system, 1,591 commits, 1,195 tests"></picture>
+</p>
+<p>
+  <a href="https://tasdiq.yoshkent.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="card-tasdiq-dark.svg"><img src="card-tasdiq-light.svg" width="49%" alt="Tasdiq — documents verified by QR, tasdiq.yoshkent.uz"></picture></a>
+  <a href="https://demo.library-id.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="card-library-dark.svg"><img src="card-library-light.svg" width="49%" alt="Library ID — digital library for universities, 564 commits"></picture></a>
+</p>
 
-**[OQIM AI](https://github.com/Behruzbek007/uztraffic)** is a research prototype for adaptive traffic signal control. A Deep Q-Network picks green phases at intersections in central Tashkent, simulated on the real OpenStreetMap road graph, with a FastAPI backend and a React + MapLibre dashboard. MIT licensed.
+**Research** · *Adaptive Traffic Signal Control of an Isolated Urban Intersection with Deep Q-Networks: A Paired, Multi-Seed Simulation Study* — manuscript, 2026.
 
-[Live demo](https://oqim.numbo.uz) · [Code](https://github.com/Behruzbek007/uztraffic) · [Good first issues](https://github.com/Behruzbek007/uztraffic/labels/good%20first%20issue) · [Workshop guide](https://github.com/Behruzbek007/uztraffic/blob/main/docs/workshop.md) · [Discussions](https://github.com/Behruzbek007/uztraffic/discussions)
+**Stack** · Python, FastAPI, PyTorch · TypeScript, React, Next.js · PostgreSQL, Prisma · Docker
 
-> Honest status: the DQN beats a fixed-time plan in its training environment but is still about 17% worse in the city simulation. Closing that gap is [the main open problem](https://github.com/Behruzbek007/uztraffic/issues/36).
-
-### Research
-
-*Adaptive Traffic Signal Control of an Isolated Urban Intersection with Deep Q-Networks: A Paired, Multi-Seed Simulation Study with Rule-Based Baselines, Reward Ablation and Observation-Robustness Analysis* — manuscript, 2026.
-
-### Working with
-
-Python · FastAPI · NumPy · PyTorch · scikit-learn · TypeScript · React · Next.js · PostgreSQL · Docker
-
-### Say hi
-
-Contributions and questions are welcome, in English or Uzbek. Pick an issue, open a discussion, or send a pull request.
-<br>Savollarni o'zbek tilida ham yozishingiz mumkin.
+Information Security student at Vatan University, Tashkent. Questions and contributions are welcome — in English or Uzbek.
 
 <sub>Older accounts: [@Kirito514](https://github.com/Kirito514), [@ybehruzbek](https://github.com/ybehruzbek). New work happens here.</sub>
-
